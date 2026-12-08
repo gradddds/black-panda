@@ -1,0 +1,4 @@
+# One token per line.  Lines starting with # are ignored.
+# You can label them:  main: MTA...
+# Example (not a real token):
+# main: MTAwMDAwMDAwMDAwMDAwMDAw.GAAAAA.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
